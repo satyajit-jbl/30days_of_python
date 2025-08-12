@@ -1,0 +1,1 @@
+print("This is Satyajit, Start learning Python from this day")
